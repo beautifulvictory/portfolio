@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An enterprise customer marketing portfolio featuring published stories across AI, cloud modernization, and digital experiences.">
+  <title>Enterprise Marketing Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="home">
+  <a class="skip" href="#work">Skip to the work</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#home"><span class="mark" aria-hidden="true">✳</span><span id="brand-name">Marketing Portfolio</span></a>
+      <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a id="contact" hidden>Contact ↗</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div>
+          <p class="eyebrow"><span></span> Enterprise customer marketing</p>
+          <h1>Big ideas.<br><em>Real outcomes.</em></h1>
+          <p class="intro">A portfolio of published customer stories about how organizations put AI, cloud, and data to work.</p>
+          <a class="cta" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span>FIELD NOTES <b>01 / PORTFOLIO</b></span>
+          <svg viewBox="0 0 410 270" fill="none">
+            <defs>
+              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="var(--art-grid)" stroke-width="1"/></pattern>
+            </defs>
+            <path fill="url(#grid)" d="M0 0h410v270H0z"/>
+            <g stroke="var(--art-stroke)" stroke-width="1.2">
+              <circle cx="205" cy="135" r="105"/><ellipse cx="205" cy="135" rx="74" ry="105"/><ellipse cx="205" cy="135" rx="36" ry="105"/>
+              <ellipse cx="205" cy="135" rx="105" ry="69"/><ellipse cx="205" cy="135" rx="105" ry="34"/>
+              <path d="M100 135h210M205 30v210M74 222l262-174" stroke-dasharray="4 5"/>
+              <path d="M54 42v18m-9-9h18m289 158v18m-9-9h18"/>
+            </g>
+            <circle cx="151" cy="171" r="5" fill="var(--mint)"/><circle cx="266" cy="95" r="6" fill="var(--peach)"/>
+          </svg>
+          <span>THE CUSTOMER STORY INDEX <b>GLOBAL EDITION</b></span>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="work wrap" aria-labelledby="work-title">
+      <p class="eyebrow"><span></span> 01 / Selected work</p>
+      <div class="section-heading"><h2 id="work-title">Customer stories</h2><p>Explore the business challenges, technology decisions, and outcomes documented by the original publishers.</p></div>
+      <div id="featured" class="grid"></div>
+      <div class="library">
+        <div class="section-heading"><h3>Story library</h3><p id="result-count" role="status"></p></div>
+        <div id="controls" class="controls" hidden>
+          <div id="filters" class="filters" role="group" aria-label="Filter stories by topic"></div>
+          <label class="search"><span class="sr-only">Search customer stories</span><input id="search" type="search" placeholder="Search stories…"></label>
+        </div>
+        <div id="stories" class="grid">
+          <p id="load-message">Story collection unavailable. Make sure the portfolio files are published together and reload the page.</p>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about">
+      <div class="wrap section-heading">
+        <div><p class="eyebrow"><span></span> 02 / About</p><h2 id="about-title">About this portfolio</h2><p id="about-role" hidden></p></div>
+        <div><p id="bio">My marketing portfolio centers on customer stories that make enterprise technology concrete: what needed to change, what customers built, and what happened next.</p><p class="note">Metrics describe customer outcomes reported by the linked publishers, not individual marketing results.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Enterprise marketing portfolio</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
